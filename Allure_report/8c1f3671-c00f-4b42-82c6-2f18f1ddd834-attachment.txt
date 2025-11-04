@@ -1,0 +1,8 @@
+[32mINFO    [0m Test_login:test_login.py:24 going to url
+[32mINFO    [0m Test_login:test_login.py:27 click on login Button
+[32mINFO    [0m Test_login:test_login.py:29 Entering Email Address-->test@test21.com
+[32mINFO    [0m Test_login:test_login.py:31 Entering Password--->123456
+[32mINFO    [0m Test_login:test_login.py:33 click on submit button
+[32mINFO    [0m Test_login:test_login.py:36 validate login status
+[32mINFO    [0m Test_login:test_login.py:38 Test case 001 is Passed
+[32mINFO    [0m Test_login:test_login.py:39 Capturing screen shot

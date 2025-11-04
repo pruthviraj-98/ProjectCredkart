@@ -1,0 +1,7 @@
+[32mINFO    [0m Test_login_params:test_login_params.py:22 going to url
+[32mINFO    [0m Test_login_params:test_login_params.py:24 click on login button
+[32mINFO    [0m Test_login_params:test_login_params.py:27 Entering Email_address-->test@test21.com
+[32mINFO    [0m Test_login_params:test_login_params.py:29 Entering password--->123456
+[32mINFO    [0m Test_login_params:test_login_params.py:32 click on submit button
+[32mINFO    [0m Test_login_params:test_login_params.py:35 validating login status
+[32mINFO    [0m Test_login_params:test_login_params.py:58 Test case 004 is passed

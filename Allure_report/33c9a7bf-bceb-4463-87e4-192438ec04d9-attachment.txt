@@ -1,0 +1,34 @@
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:30 going To url
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:32 clicking on Login Button
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:34 Entering Email adress--->test@test21.com
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:36 Entering Password-->123456
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:38 clicking on submit Button
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:41 Validating order Amount
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:43 clicking on applemackbook
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:45 click on add to cart
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:47 select 1st product quantity 
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:49 click on continue shopping
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:52 click on apple idea pad retina
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:54 click on add to cart
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:56 select 2nd product quantity 
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:58 clicking on continue shoping
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:61 click on headphone
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:63 click on add to cart
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:65 select 3rd product quantity
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:68 verify order palce
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:70 clicking on proced to checkout
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:73 Entering First Name-->pruthviraj
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:75 Entering Last Name-->Deokate
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:77 Entering Mobile No-->8830393631
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:79 Entering Address-->Surbhi Nagar yavatmal
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:81 Entering zip code-->445001
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:83 Entering city
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:85 Entering owner Name-->Tushar
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:87 Entering CVV No--->257
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:89 Entering card Number
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:94 Entering xpiry year
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:96 Entering Month
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:98 clicking on continue to checkout
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:101 validating order place 
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:103 Test case 003 Pass
+[32mINFO    [0m Test_proceed_To_check_out:test_proceed_To_check_out.py:104 captured screen shot

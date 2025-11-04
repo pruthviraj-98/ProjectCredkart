@@ -1,0 +1,7 @@
+Expected_Subtotal7399.91
+Actual_Total8361.9
+Expected_Tax961.99
+Actual_Tax961.99
+Expected_Total8361.9
+Actual_Total8361.9
+Test case 002 is pass

@@ -1,0 +1,747 @@
+ 2025-11-04 13:57:44,950 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 13:57:45,317 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 13:57:45,451 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 13:57:45,594 : INFO : Test_login : test_login : 25 : Going to url
+ 2025-11-04 13:57:45,594 : INFO : Test_login : test_login : 25 : Going to url
+ 2025-11-04 13:57:45,731 : INFO : Test_login : test_login : 24 : going to url
+ 2025-11-04 13:57:45,731 : INFO : Test_login : test_login : 24 : going to url
+ 2025-11-04 13:57:45,755 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 13:57:45,779 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 13:57:46,112 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 13:57:46,239 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 13:57:46,313 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 13:57:47,316 : INFO : Test_order_amount : test_order_amount : 26 : Going to url
+ 2025-11-04 13:57:47,607 : INFO : Test_login : test_login : 27 : Counting the Number of Rows
+ 2025-11-04 13:57:47,607 : INFO : Test_login : test_login : 27 : Counting the Number of Rows
+ 2025-11-04 13:57:47,632 : INFO : Test_order_amount : test_order_amount : 28 : click on login Button
+ 2025-11-04 13:57:47,943 : INFO : Test_login : test_login : 27 : click on login Button
+ 2025-11-04 13:57:47,943 : INFO : Test_login : test_login : 27 : click on login Button
+ 2025-11-04 13:57:48,090 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 30 : going To url
+ 2025-11-04 13:57:48,090 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 32 : clicking on Login Button
+ 2025-11-04 13:57:48,159 : INFO : Test_login : test_login : 31 : Reading Email adress password and Expected result from file
+ 2025-11-04 13:57:48,159 : INFO : Test_login : test_login : 31 : Reading Email adress password and Expected result from file
+ 2025-11-04 13:57:48,392 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 13:57:48,750 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:57:48,750 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:57:49,098 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 13:57:49,368 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 13:57:49,549 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 13:57:50,062 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 13:57:50,643 : INFO : Test_login : test_login : 29 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:57:50,643 : INFO : Test_login : test_login : 29 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:57:50,688 : INFO : Test_order_amount : test_order_amount : 30 : click on login Button
+ 2025-11-04 13:57:51,242 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 34 : Entering Email adress--->test@test21.com
+ 2025-11-04 13:57:51,623 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 13:57:51,794 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 13:57:51,813 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:57:51,813 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:57:51,847 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 13:57:52,070 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 13:57:52,383 : INFO : Test_login : test_login : 31 : Entering Password--->123456
+ 2025-11-04 13:57:52,383 : INFO : Test_login : test_login : 31 : Entering Password--->123456
+ 2025-11-04 13:57:52,383 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 36 : Entering Password-->123456
+ 2025-11-04 13:57:52,397 : INFO : Test_order_amount : test_order_amount : 32 : Entering password--->123456
+ 2025-11-04 13:57:52,621 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 13:57:52,659 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 13:57:52,659 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 13:57:52,882 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 13:57:52,908 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 13:57:53,036 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 13:57:53,161 : INFO : Test_login : test_login : 33 : click on submit button
+ 2025-11-04 13:57:53,161 : INFO : Test_login : test_login : 33 : click on submit button
+ 2025-11-04 13:57:53,169 : INFO : Test_order_amount : test_order_amount : 34 : click on submit button
+ 2025-11-04 13:57:53,179 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 38 : clicking on submit Button
+ 2025-11-04 13:57:53,383 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:57:53,383 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:57:53,574 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 13:57:53,970 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 13:57:54,498 : INFO : Test_login : test_login : 36 : validate login status
+ 2025-11-04 13:57:54,498 : INFO : Test_login : test_login : 36 : validate login status
+ 2025-11-04 13:57:54,579 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 13:57:54,600 : INFO : Test_login : test_login : 38 : Test case 001 is Passed
+ 2025-11-04 13:57:54,600 : INFO : Test_login : test_login : 38 : Test case 001 is Passed
+ 2025-11-04 13:57:54,600 : INFO : Test_login : test_login : 39 : Capturing screen shot
+ 2025-11-04 13:57:54,600 : INFO : Test_login : test_login : 39 : Capturing screen shot
+ 2025-11-04 13:57:54,834 : INFO : Test_login_params : test_login_params : 38 : caputred screen shots
+ 2025-11-04 13:57:54,836 : INFO : Test_login_params : test_login_params : 39 : Test case 004 is Passed
+ 2025-11-04 13:57:54,845 : INFO : Test_order_amount : test_order_amount : 37 : validating login Status
+ 2025-11-04 13:57:54,847 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 41 : Validating order Amount
+ 2025-11-04 13:57:54,847 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 43 : clicking on applemackbook
+ 2025-11-04 13:57:54,914 : INFO : Test_order_amount : test_order_amount : 39 : capture Pass screen shot
+ 2025-11-04 13:57:55,171 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:57:55,171 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:57:55,197 : INFO : Test_login_params : test_login_params : 58 : Test case 004 is passed
+ 2025-11-04 13:57:55,231 : INFO : Test_login : test_login : 50 : validating Expected result Pass
+ 2025-11-04 13:57:55,231 : INFO : Test_login : test_login : 50 : validating Expected result Pass
+ 2025-11-04 13:57:55,231 : INFO : Test_login : test_login : 52 : Writing data from file
+ 2025-11-04 13:57:55,231 : INFO : Test_login : test_login : 52 : Writing data from file
+ 2025-11-04 13:57:55,484 : INFO : Test_order_amount : test_order_amount : 50 : Validating order amount
+ 2025-11-04 13:57:55,486 : INFO : Test_order_amount : test_order_amount : 52 : clicking on Applemackbook
+ 2025-11-04 13:57:55,768 : INFO : Test_login : test_login : 54 : clicking on logout button
+ 2025-11-04 13:57:55,768 : INFO : Test_login : test_login : 54 : clicking on logout button
+ 2025-11-04 13:57:55,910 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 45 : click on add to cart
+ 2025-11-04 13:57:56,031 : INFO : Test_login_params : test_login_params : 58 : Test case 004 is passed
+ 2025-11-04 13:57:56,136 : INFO : Test_login_params : test_login_params : 58 : Test case 004 is passed
+ 2025-11-04 13:57:56,254 : INFO : Test_login : test_login : 56 : clicking on logout button
+ 2025-11-04 13:57:56,254 : INFO : Test_login : test_login : 56 : clicking on logout button
+ 2025-11-04 13:57:56,303 : INFO : Test_order_amount : test_order_amount : 54 : clicking on add to cart
+ 2025-11-04 13:57:56,763 : INFO : Test_order_amount : test_order_amount : 56 : select product quantity
+ 2025-11-04 13:57:57,032 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 47 : select 1st product quantity 
+ 2025-11-04 13:57:57,194 : INFO : Test_login : test_login : 58 : capture screen shot
+ 2025-11-04 13:57:57,194 : INFO : Test_login : test_login : 58 : capture screen shot
+ 2025-11-04 13:57:57,425 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 49 : click on continue shopping
+ 2025-11-04 13:57:57,555 : INFO : Test_order_amount : test_order_amount : 58 : clicking on continue shopping
+ 2025-11-04 13:57:57,970 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:57:57,970 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:57:58,536 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:57:58,536 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:57:58,729 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 13:57:58,729 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 13:57:58,898 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:57:58,898 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:57:59,034 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:57:59,034 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:57:59,864 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 52 : click on apple idea pad retina
+ 2025-11-04 13:57:59,872 : INFO : Test_order_amount : test_order_amount : 61 : clicking on appleidea pad retina
+ 2025-11-04 13:58:00,321 : INFO : Test_order_amount : test_order_amount : 63 : clicking on add to cart button
+ 2025-11-04 13:58:00,321 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 54 : click on add to cart
+ 2025-11-04 13:58:00,957 : INFO : Test_order_amount : test_order_amount : 65 : selecting 2nd product quantity
+ct quantity 
+ 2025-11-04 13:58:01,146 : INFO : Test_order_amount : test_order_amount : 67 : clicking on continue shoping
+ 2025-11-04 13:58:01,181 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 58 : clicking on continue shoping
+ 2025-11-04 13:58:01,316 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 13:58:01,316 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 13:58:01,365 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 13:58:01,365 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 13:58:01,365 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 13:58:01,365 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 13:58:01,365 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 13:58:01,365 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 13:58:01,416 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 13:58:01,416 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 13:58:01,895 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:58:01,895 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:58:02,189 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:58:02,189 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:58:02,296 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 13:58:02,296 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 13:58:02,373 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:58:02,373 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:58:02,452 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:58:02,452 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:58:03,434 : INFO : Test_order_amount : test_order_amount : 70 : clicking on headphone
+ 2025-11-04 13:58:03,562 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 61 : click on headphone
+ 2025-11-04 13:58:03,828 : INFO : Test_order_amount : test_order_amount : 72 : clicking on add to cart
+ 2025-11-04 13:58:03,951 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 63 : click on add to cart
+ 2025-11-04 13:58:04,331 : INFO : Test_order_amount : test_order_amount : 74 : selecting 3rd product quantity
+ 2025-11-04 13:58:04,469 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 13:58:04,469 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 13:58:04,512 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 13:58:04,512 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 13:58:04,512 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 13:58:04,512 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 13:58:04,512 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 13:58:04,512 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 13:58:04,513 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 65 : select 3rd product quantity
+ 2025-11-04 13:58:04,602 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 13:58:04,602 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 13:58:04,700 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 68 : verify order palce
+ 2025-11-04 13:58:04,702 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 70 : clicking on proced to checkout
+ 2025-11-04 13:58:05,187 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:58:05,187 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:58:05,515 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:58:05,515 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:58:05,627 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 13:58:05,627 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 13:58:05,700 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:58:05,700 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:58:06,148 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:58:06,148 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:58:06,521 : INFO : Test_order_amount : test_order_amount : 77 : validating order amount
+ 2025-11-04 13:58:06,677 : INFO : Test_order_amount : test_order_amount : 79 : Test case 002  Pass
+ 2025-11-04 13:58:06,677 : INFO : Test_order_amount : test_order_amount : 80 : capture screen shot
+ 2025-11-04 13:58:07,284 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 73 : Entering First Name-->pruthviraj
+ 2025-11-04 13:58:07,375 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 75 : Entering Last Name-->Deokate
+ 2025-11-04 13:58:07,463 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 77 : Entering Mobile No-->8830393631
+ 2025-11-04 13:58:07,583 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 79 : Entering Address-->Surbhi Nagar yavatmal
+ 2025-11-04 13:58:07,706 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 81 : Entering zip code-->445001
+ 2025-11-04 13:58:07,779 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 83 : Entering city
+ 2025-11-04 13:58:07,918 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 85 : Entering owner Name-->Tushar
+ 2025-11-04 13:58:07,995 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 87 : Entering CVV No--->257
+ 2025-11-04 13:58:08,067 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 89 : Entering card Number
+ 2025-11-04 13:58:08,160 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 13:58:08,160 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 13:58:08,212 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 13:58:08,212 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 13:58:08,212 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 13:58:08,212 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 13:58:08,212 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 13:58:08,212 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 13:58:08,273 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 13:58:08,273 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 13:58:08,319 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 94 : Entering xpiry year
+ 2025-11-04 13:58:08,449 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 96 : Entering Month
+ 2025-11-04 13:58:08,622 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 98 : clicking on continue to checkout
+ 2025-11-04 13:58:09,120 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 101 : validating order place 
+ 2025-11-04 13:58:09,197 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 103 : Test case 003 Pass
+ 2025-11-04 13:58:09,198 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 104 : captured screen shot
+ 2025-11-04 13:59:19,179 : INFO : Test_login : test_login : 24 : going to url
+ 2025-11-04 13:59:19,179 : INFO : Test_login : test_login : 24 : going to url
+ 2025-11-04 13:59:21,385 : INFO : Test_login : test_login : 27 : click on login Button
+ 2025-11-04 13:59:21,385 : INFO : Test_login : test_login : 27 : click on login Button
+ 2025-11-04 13:59:21,761 : INFO : Test_login : test_login : 29 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:59:21,761 : INFO : Test_login : test_login : 29 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:59:21,894 : INFO : Test_login : test_login : 31 : Entering Password--->123456
+ 2025-11-04 13:59:21,894 : INFO : Test_login : test_login : 31 : Entering Password--->123456
+ 2025-11-04 13:59:21,981 : INFO : Test_login : test_login : 33 : click on submit button
+ 2025-11-04 13:59:21,981 : INFO : Test_login : test_login : 33 : click on submit button
+ 2025-11-04 13:59:22,097 : INFO : Test_login : test_login : 36 : validate login status
+ 2025-11-04 13:59:22,097 : INFO : Test_login : test_login : 36 : validate login status
+ 2025-11-04 13:59:22,839 : INFO : Test_login : test_login : 38 : Test case 001 is Passed
+ 2025-11-04 13:59:22,839 : INFO : Test_login : test_login : 38 : Test case 001 is Passed
+ 2025-11-04 13:59:22,839 : INFO : Test_login : test_login : 39 : Capturing screen shot
+ 2025-11-04 13:59:22,839 : INFO : Test_login : test_login : 39 : Capturing screen shot
+ 2025-11-04 13:59:28,081 : INFO : Test_login : test_login : 25 : Going to url
+ 2025-11-04 13:59:28,081 : INFO : Test_login : test_login : 25 : Going to url
+ 2025-11-04 13:59:30,082 : INFO : Test_login : test_login : 27 : Counting the Number of Rows
+ 2025-11-04 13:59:30,082 : INFO : Test_login : test_login : 27 : Counting the Number of Rows
+ 2025-11-04 13:59:30,115 : INFO : Test_login : test_login : 31 : Reading Email adress password and Expected result from file
+ 2025-11-04 13:59:30,115 : INFO : Test_login : test_login : 31 : Reading Email adress password and Expected result from file
+ 2025-11-04 13:59:30,323 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:59:30,323 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:59:30,592 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:59:30,592 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:59:30,725 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 13:59:30,725 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 13:59:30,826 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:59:30,826 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:59:30,945 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:59:30,945 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:59:31,842 : INFO : Test_login : test_login : 50 : validating Expected result Pass
+ 2025-11-04 13:59:31,842 : INFO : Test_login : test_login : 50 : validating Expected result Pass
+ 2025-11-04 13:59:31,844 : INFO : Test_login : test_login : 52 : Writing data from file
+ 2025-11-04 13:59:31,844 : INFO : Test_login : test_login : 52 : Writing data from file
+ 2025-11-04 13:59:31,878 : INFO : Test_login : test_login : 54 : clicking on logout button
+ 2025-11-04 13:59:31,878 : INFO : Test_login : test_login : 54 : clicking on logout button
+ 2025-11-04 13:59:31,965 : INFO : Test_login : test_login : 56 : clicking on logout button
+ 2025-11-04 13:59:31,965 : INFO : Test_login : test_login : 56 : clicking on logout button
+ 2025-11-04 13:59:32,083 : INFO : Test_login : test_login : 58 : capture screen shot
+ 2025-11-04 13:59:32,083 : INFO : Test_login : test_login : 58 : capture screen shot
+ 2025-11-04 13:59:32,904 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:59:32,904 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:59:33,217 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:59:33,217 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:59:33,300 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 13:59:33,300 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 13:59:33,374 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:59:33,374 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:59:33,445 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:59:33,445 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:59:35,459 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 13:59:35,459 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 13:59:35,499 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 13:59:35,499 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 13:59:35,499 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 13:59:35,499 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 13:59:35,499 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 13:59:35,499 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 13:59:35,560 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 13:59:35,560 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 13:59:36,097 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:59:36,097 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:59:36,415 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:59:36,415 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:59:36,548 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 13:59:36,548 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 13:59:36,630 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:59:36,630 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:59:37,179 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:59:37,179 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:59:39,237 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 13:59:39,237 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 13:59:39,274 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 13:59:39,274 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 13:59:39,274 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 13:59:39,274 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 13:59:39,274 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 13:59:39,274 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 13:59:39,330 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 13:59:39,330 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 13:59:39,882 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:59:39,882 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 13:59:40,260 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:59:40,260 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 13:59:40,395 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 13:59:40,395 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 13:59:40,492 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:59:40,492 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 13:59:40,617 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:59:40,617 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 13:59:42,676 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 13:59:42,676 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 13:59:42,733 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 13:59:42,733 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 13:59:42,733 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 13:59:42,733 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 13:59:42,735 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 13:59:42,735 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 13:59:42,798 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 13:59:42,798 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 13:59:47,634 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 13:59:47,874 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 13:59:48,162 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 13:59:48,292 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 13:59:48,381 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 13:59:49,235 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 13:59:49,265 : INFO : Test_login_params : test_login_params : 38 : caputred screen shots
+ 2025-11-04 13:59:49,265 : INFO : Test_login_params : test_login_params : 39 : Test case 004 is Passed
+ 2025-11-04 13:59:54,303 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 13:59:54,507 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 13:59:54,855 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 13:59:54,967 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 13:59:55,063 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 13:59:55,169 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 13:59:57,206 : INFO : Test_login_params : test_login_params : 58 : Test case 004 is passed
+ 2025-11-04 14:00:02,557 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 14:00:02,730 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 14:00:03,041 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 14:00:03,199 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 14:00:03,360 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 14:00:03,487 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 14:00:05,826 : INFO : Test_login_params : test_login_params : 58 : Test case 004 is passed
+ 2025-11-04 14:00:10,382 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 14:00:10,599 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 14:00:10,868 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 14:00:11,005 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 14:00:11,102 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 14:00:11,202 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 14:00:13,207 : INFO : Test_login_params : test_login_params : 58 : Test case 004 is passed
+ 2025-11-04 14:00:17,888 : INFO : Test_order_amount : test_order_amount : 26 : Going to url
+ 2025-11-04 14:00:18,081 : INFO : Test_order_amount : test_order_amount : 28 : click on login Button
+ 2025-11-04 14:00:18,383 : INFO : Test_order_amount : test_order_amount : 30 : click on login Button
+ 2025-11-04 14:00:18,497 : INFO : Test_order_amount : test_order_amount : 32 : Entering password--->123456
+ 2025-11-04 14:00:18,612 : INFO : Test_order_amount : test_order_amount : 34 : click on submit button
+ 2025-11-04 14:00:18,726 : INFO : Test_order_amount : test_order_amount : 37 : validating login Status
+ 2025-11-04 14:00:19,411 : INFO : Test_order_amount : test_order_amount : 39 : capture Pass screen shot
+ 2025-11-04 14:00:19,763 : INFO : Test_order_amount : test_order_amount : 50 : Validating order amount
+ 2025-11-04 14:00:19,763 : INFO : Test_order_amount : test_order_amount : 52 : clicking on Applemackbook
+ 2025-11-04 14:00:19,995 : INFO : Test_order_amount : test_order_amount : 54 : clicking on add to cart
+ 2025-11-04 14:00:20,326 : INFO : Test_order_amount : test_order_amount : 56 : select product quantity
+ 2025-11-04 14:00:20,471 : INFO : Test_order_amount : test_order_amount : 58 : clicking on continue shopping
+ 2025-11-04 14:00:22,792 : INFO : Test_order_amount : test_order_amount : 61 : clicking on appleidea pad retina
+ 2025-11-04 14:00:23,057 : INFO : Test_order_amount : test_order_amount : 63 : clicking on add to cart button
+ 2025-11-04 14:00:23,574 : INFO : Test_order_amount : test_order_amount : 65 : selecting 2nd product quantity
+ 2025-11-04 14:00:23,695 : INFO : Test_order_amount : test_order_amount : 67 : clicking on continue shoping
+ 2025-11-04 14:00:25,982 : INFO : Test_order_amount : test_order_amount : 70 : clicking on headphone
+ 2025-11-04 14:00:26,377 : INFO : Test_order_amount : test_order_amount : 72 : clicking on add to cart
+ 2025-11-04 14:00:26,836 : INFO : Test_order_amount : test_order_amount : 74 : selecting 3rd product quantity
+ 2025-11-04 14:00:28,990 : INFO : Test_order_amount : test_order_amount : 77 : validating order amount
+ 2025-11-04 14:00:29,161 : INFO : Test_order_amount : test_order_amount : 79 : Test case 002  Pass
+ 2025-11-04 14:00:29,161 : INFO : Test_order_amount : test_order_amount : 80 : capture screen shot
+ 2025-11-04 14:00:34,009 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 30 : going To url
+ 2025-11-04 14:00:34,013 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 32 : clicking on Login Button
+ 2025-11-04 14:00:34,354 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 34 : Entering Email adress--->test@test21.com
+ 2025-11-04 14:00:34,475 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 36 : Entering Password-->123456
+ 2025-11-04 14:00:34,569 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 38 : clicking on submit Button
+ 2025-11-04 14:00:35,494 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 41 : Validating order Amount
+ 2025-11-04 14:00:35,494 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 43 : clicking on applemackbook
+ 2025-11-04 14:00:35,796 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 45 : click on add to cart
+ 2025-11-04 14:00:36,197 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 47 : select 1st product quantity 
+ 2025-11-04 14:00:36,338 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 49 : click on continue shopping
+ 2025-11-04 14:00:38,662 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 52 : click on apple idea pad retina
+ 2025-11-04 14:00:38,972 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 54 : click on add to cart
+ 2025-11-04 14:00:39,441 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 56 : select 2nd product quantity 
+ 2025-11-04 14:00:39,574 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 58 : clicking on continue shoping
+ 2025-11-04 14:00:41,849 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 61 : click on headphone
+ 2025-11-04 14:00:42,249 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 63 : click on add to cart
+ 2025-11-04 14:00:42,332 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 65 : select 3rd product quantity
+ 2025-11-04 14:00:42,920 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 68 : verify order palce
+ 2025-11-04 14:00:42,920 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 70 : clicking on proced to checkout
+ 2025-11-04 14:00:45,251 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 73 : Entering First Name-->pruthviraj
+ 2025-11-04 14:00:45,383 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 75 : Entering Last Name-->Deokate
+ 2025-11-04 14:00:45,515 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 77 : Entering Mobile No-->8830393631
+ 2025-11-04 14:00:45,630 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 79 : Entering Address-->Surbhi Nagar yavatmal
+ 2025-11-04 14:00:45,772 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 81 : Entering zip code-->445001
+ 2025-11-04 14:00:45,927 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 83 : Entering city
+ 2025-11-04 14:00:46,056 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 85 : Entering owner Name-->Tushar
+ 2025-11-04 14:00:46,134 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 87 : Entering CVV No--->257
+ 2025-11-04 14:00:46,225 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 89 : Entering card Number
+ 2025-11-04 14:00:46,463 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 94 : Entering xpiry year
+ 2025-11-04 14:00:46,587 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 96 : Entering Month
+ 2025-11-04 14:00:46,700 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 98 : clicking on continue to checkout
+ 2025-11-04 14:00:47,105 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 101 : validating order place 
+ 2025-11-04 14:00:47,178 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 103 : Test case 003 Pass
+ 2025-11-04 14:00:47,178 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 104 : captured screen shot
+ 2025-11-04 15:10:47,132 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 30 : going To url
+ 2025-11-04 15:10:47,134 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 32 : clicking on Login Button
+ 2025-11-04 15:10:47,175 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 15:10:47,282 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 15:10:47,806 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 15:10:47,860 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 15:10:48,647 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 15:10:48,653 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 34 : Entering Email adress--->test@test21.com
+ 2025-11-04 15:10:48,785 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 15:10:48,930 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 15:10:49,166 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 15:10:53,520 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 15:10:53,832 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 36 : Entering Password-->123456
+ 2025-11-04 15:10:53,836 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 15:10:54,020 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 15:10:54,857 : INFO : Test_login : test_login : 24 : going to url
+ 2025-11-04 15:10:54,857 : INFO : Test_login : test_login : 24 : going to url
+ 2025-11-04 15:10:54,975 : INFO : Test_login : test_login : 25 : Going to url
+ 2025-11-04 15:10:54,975 : INFO : Test_login : test_login : 25 : Going to url
+ 2025-11-04 15:10:55,296 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 38 : clicking on submit Button
+ 2025-11-04 15:10:55,505 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 15:10:55,572 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 15:10:55,593 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 15:10:55,600 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 15:10:55,766 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 15:10:56,192 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 15:10:57,211 : INFO : Test_login : test_login : 27 : Counting the Number of Rows
+ 2025-11-04 15:10:57,211 : INFO : Test_login : test_login : 27 : Counting the Number of Rows
+ 2025-11-04 15:10:58,248 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 41 : Validating order Amount
+ 2025-11-04 15:10:58,248 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 43 : clicking on applemackbook
+ 2025-11-04 15:10:58,335 : INFO : Test_login : test_login : 27 : click on login Button
+g login status
+ 2025-11-04 15:10:58,335 : INFO : Test_login : test_login : 27 : click on login Button
+ 2025-11-04 15:10:58,624 : INFO : Test_login : test_login : 31 : Reading Email adress password and Expected result from file
+ 2025-11-04 15:10:58,624 : INFO : Test_login : test_login : 31 : Reading Email adress password and Expected result from file
+ 2025-11-04 15:10:59,227 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:10:59,227 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:10:59,233 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 15:10:59,850 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 15:11:00,781 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 15:11:00,852 : INFO : Test_login : test_login : 29 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:11:00,852 : INFO : Test_login : test_login : 29 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:11:00,878 : INFO : Test_login_params : test_login_params : 58 : Test case 004 is passed
+ 2025-11-04 15:11:00,891 : INFO : Test_order_amount : test_order_amount : 26 : Going to url
+ 2025-11-04 15:11:01,297 : INFO : Test_order_amount : test_order_amount : 28 : click on login Button
+ 2025-11-04 15:11:01,484 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 45 : click on add to cart
+ 2025-11-04 15:11:01,492 : INFO : Test_login_params : test_login_params : 58 : Test case 004 is passed
+ 2025-11-04 15:11:02,822 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 15:11:03,069 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:11:03,069 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:11:03,111 : INFO : Test_login_params : test_login_params : 58 : Test case 004 is passed
+ 2025-11-04 15:11:03,207 : INFO : Test_login : test_login : 31 : Entering Password--->123456
+ 2025-11-04 15:11:03,207 : INFO : Test_login : test_login : 31 : Entering Password--->123456
+ 2025-11-04 15:11:03,410 : INFO : Test_order_amount : test_order_amount : 30 : click on login Button
+ 2025-11-04 15:11:03,998 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 15:11:04,316 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 15:11:04,316 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 15:11:04,359 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 47 : select 1st product quantity 
+ 2025-11-04 15:11:04,436 : INFO : Test_order_amount : test_order_amount : 32 : Entering password--->123456
+ 2025-11-04 15:11:04,532 : INFO : Test_login : test_login : 33 : click on submit button
+ 2025-11-04 15:11:04,532 : INFO : Test_login : test_login : 33 : click on submit button
+ 2025-11-04 15:11:04,915 : INFO : Test_order_amount : test_order_amount : 34 : click on submit button
+ 2025-11-04 15:11:05,028 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:11:05,028 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:11:05,462 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 49 : click on continue shopping
+ 2025-11-04 15:11:06,001 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 15:11:06,163 : INFO : Test_login : test_login : 36 : validate login status
+ 2025-11-04 15:11:06,163 : INFO : Test_login : test_login : 36 : validate login status
+ 2025-11-04 15:11:06,169 : INFO : Test_order_amount : test_order_amount : 37 : validating login Status
+ 2025-11-04 15:11:06,317 : INFO : Test_login_params : test_login_params : 38 : caputred screen shots
+ 2025-11-04 15:11:06,319 : INFO : Test_login_params : test_login_params : 39 : Test case 004 is Passed
+ 2025-11-04 15:11:06,325 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:11:06,325 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:11:06,366 : INFO : Test_order_amount : test_order_amount : 39 : capture Pass screen shot
+ 2025-11-04 15:11:06,385 : INFO : Test_login : test_login : 38 : Test case 001 is Passed
+ 2025-11-04 15:11:06,385 : INFO : Test_login : test_login : 38 : Test case 001 is Passed
+ 2025-11-04 15:11:06,385 : INFO : Test_login : test_login : 39 : Capturing screen shot
+ 2025-11-04 15:11:06,385 : INFO : Test_login : test_login : 39 : Capturing screen shot
+ 2025-11-04 15:11:06,484 : INFO : Test_login : test_login : 50 : validating Expected result Pass
+ 2025-11-04 15:11:06,484 : INFO : Test_login : test_login : 50 : validating Expected result Pass
+ 2025-11-04 15:11:06,484 : INFO : Test_login : test_login : 52 : Writing data from file
+ 2025-11-04 15:11:06,484 : INFO : Test_login : test_login : 52 : Writing data from file
+ 2025-11-04 15:11:06,770 : INFO : Test_login : test_login : 54 : clicking on logout button
+ 2025-11-04 15:11:06,770 : INFO : Test_login : test_login : 54 : clicking on logout button
+ 2025-11-04 15:11:07,066 : INFO : Test_order_amount : test_order_amount : 50 : Validating order amount
+ 2025-11-04 15:11:07,068 : INFO : Test_order_amount : test_order_amount : 52 : clicking on Applemackbook
+ 2025-11-04 15:11:07,313 : INFO : Test_login : test_login : 56 : clicking on logout button
+ 2025-11-04 15:11:07,313 : INFO : Test_login : test_login : 56 : clicking on logout button
+ 2025-11-04 15:11:07,672 : INFO : Test_order_amount : test_order_amount : 54 : clicking on add to cart
+ 2025-11-04 15:11:07,935 : INFO : Test_order_amount : test_order_amount : 56 : select product quantity
+ 2025-11-04 15:11:08,130 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 52 : click on apple idea pad retina
+ 2025-11-04 15:11:08,299 : INFO : Test_login : test_login : 58 : capture screen shot
+ 2025-11-04 15:11:08,299 : INFO : Test_login : test_login : 58 : capture screen shot
+ 2025-11-04 15:11:08,752 : INFO : Test_order_amount : test_order_amount : 58 : clicking on continue shopping
+ 2025-11-04 15:11:08,798 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 54 : click on add to cart
+ 2025-11-04 15:11:09,054 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 56 : select 2nd product quantity 
+ 2025-11-04 15:11:09,348 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:11:09,348 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:11:09,738 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 58 : clicking on continue shoping
+ 2025-11-04 15:11:09,815 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:11:09,815 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:11:10,130 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 15:11:10,130 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 15:11:10,340 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:11:10,340 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:11:10,850 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:11:10,850 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:11:11,156 : INFO : Test_order_amount : test_order_amount : 61 : clicking on appleidea pad retina
+ 2025-11-04 15:11:11,529 : INFO : Test_order_amount : test_order_amount : 63 : clicking on add to cart button
+ 2025-11-04 15:11:11,663 : INFO : Test_order_amount : test_order_amount : 65 : selecting 2nd product quantity
+ 2025-11-04 15:11:12,087 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 61 : click on headphone
+ 2025-11-04 15:11:12,277 : INFO : Test_order_amount : test_order_amount : 67 : clicking on continue shoping
+ 2025-11-04 15:11:12,496 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 63 : click on add to cart
+ 2025-11-04 15:11:12,914 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 15:11:12,914 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 15:11:12,959 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 65 : select 3rd product quantity
+ 2025-11-04 15:11:13,007 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 15:11:13,007 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 15:11:13,007 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 15:11:13,007 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 15:11:13,007 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 15:11:13,007 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 15:11:13,096 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 15:11:13,096 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 15:11:13,191 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 68 : verify order palce
+ 2025-11-04 15:11:13,191 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 70 : clicking on proced to checkout
+ 2025-11-04 15:11:13,712 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:11:13,712 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:11:14,105 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:11:14,105 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:11:14,311 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 15:11:14,311 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 15:11:14,717 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:11:14,717 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:11:14,845 : INFO : Test_order_amount : test_order_amount : 70 : clicking on headphone
+ 2025-11-04 15:11:15,666 : INFO : Test_order_amount : test_order_amount : 72 : clicking on add to cart
+ 2025-11-04 15:11:15,955 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:11:15,955 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:11:16,420 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 73 : Entering First Name-->pruthviraj
+ 2025-11-04 15:11:16,467 : INFO : Test_order_amount : test_order_amount : 74 : selecting 3rd product quantity
+ 2025-11-04 15:11:16,932 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 75 : Entering Last Name-->Deokate
+ 2025-11-04 15:11:17,096 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 77 : Entering Mobile No-->8830393631
+ 2025-11-04 15:11:17,331 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 79 : Entering Address-->Surbhi Nagar yavatmal
+ 2025-11-04 15:11:17,516 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 81 : Entering zip code-->445001
+ 2025-11-04 15:11:17,684 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 83 : Entering city
+ 2025-11-04 15:11:18,008 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 15:11:18,008 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 15:11:18,106 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 15:11:18,106 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 15:11:18,106 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 15:11:18,106 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 15:11:18,106 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 15:11:18,106 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 15:11:18,151 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 85 : Entering owner Name-->Tushar
+ 2025-11-04 15:11:18,295 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 15:11:18,295 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 15:11:18,549 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 87 : Entering CVV No--->257
+ 2025-11-04 15:11:18,915 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 89 : Entering card Number
+ 2025-11-04 15:11:18,954 : INFO : Test_order_amount : test_order_amount : 77 : validating order amount
+ 2025-11-04 15:11:19,103 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:11:19,103 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:11:19,509 : INFO : Test_order_amount : test_order_amount : 79 : Test case 002  Pass
+ 2025-11-04 15:11:19,509 : INFO : Test_order_amount : test_order_amount : 80 : capture screen shot
+ 2025-11-04 15:11:19,743 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:11:19,743 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:11:19,763 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 94 : Entering xpiry year
+ 2025-11-04 15:11:20,208 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 15:11:20,208 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 15:11:20,542 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:11:20,542 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:11:20,644 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 96 : Entering Month
+ 2025-11-04 15:11:21,007 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 98 : clicking on continue to checkout
+ 2025-11-04 15:11:21,224 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:11:21,224 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:11:21,567 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 101 : validating order place 
+ 2025-11-04 15:11:21,647 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 103 : Test case 003 Pass
+ 2025-11-04 15:11:21,647 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 104 : captured screen shot
+ 2025-11-04 15:11:23,280 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 15:11:23,280 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 15:11:23,369 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 15:11:23,369 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 15:11:23,369 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 15:11:23,369 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 15:11:23,369 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 15:11:23,369 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 15:11:23,431 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 15:11:23,431 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 15:13:34,300 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 15:13:34,476 : INFO : Test_order_amount : test_order_amount : 26 : Going to url
+ 2025-11-04 15:13:34,509 : INFO : Test_login : test_login : 24 : going to url
+ 2025-11-04 15:13:34,509 : INFO : Test_login : test_login : 24 : going to url
+ 2025-11-04 15:13:34,697 : INFO : Test_login : test_login : 25 : Going to url
+ 2025-11-04 15:13:34,697 : INFO : Test_login : test_login : 25 : Going to url
+ 2025-11-04 15:13:35,009 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 15:13:35,071 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 15:13:35,772 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 15:13:35,774 : INFO : Test_order_amount : test_order_amount : 28 : click on login Button
+ 2025-11-04 15:13:35,776 : INFO : Test_login_params : test_login_params : 24 : click on login button
+o url
+ 2025-11-04 15:13:35,808 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 32 : clicking on Login Button
+ 2025-11-04 15:13:36,719 : INFO : Test_login : test_login : 27 : Counting the Number of Rows
+ 2025-11-04 15:13:36,719 : INFO : Test_login : test_login : 27 : Counting the Number of Rows
+ 2025-11-04 15:13:36,946 : INFO : Test_login_params : test_login_params : 22 : going to url
+ 2025-11-04 15:13:37,481 : INFO : Test_login : test_login : 27 : click on login Button
+ 2025-11-04 15:13:37,481 : INFO : Test_login : test_login : 27 : click on login Button
+ 2025-11-04 15:13:37,608 : INFO : Test_login_params : test_login_params : 24 : click on login button
+ 2025-11-04 15:13:37,892 : INFO : Test_login : test_login : 31 : Reading Email adress password and Expected result from file
+ 2025-11-04 15:13:37,892 : INFO : Test_login : test_login : 31 : Reading Email adress password and Expected result from file
+ 2025-11-04 15:13:38,327 : INFO : Test_order_amount : test_order_amount : 30 : click on login Button
+ 2025-11-04 15:13:38,370 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:13:38,370 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:13:39,222 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 34 : Entering Email adress--->test@test21.com
+ 2025-11-04 15:13:39,226 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 15:13:39,243 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 15:13:39,269 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 15:13:39,955 : INFO : Test_order_amount : test_order_amount : 32 : Entering password--->123456
+ 2025-11-04 15:13:40,188 : INFO : Test_login_params : test_login_params : 27 : Entering Email_address-->test@test21.com
+ 2025-11-04 15:13:40,365 : INFO : Test_login : test_login : 29 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:13:40,365 : INFO : Test_login : test_login : 29 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:13:41,087 : INFO : Test_order_amount : test_order_amount : 34 : click on submit button
+ 2025-11-04 15:13:41,186 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:13:41,186 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:13:41,500 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 15:13:41,506 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 15:13:41,519 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 36 : Entering Password-->123456
+ 2025-11-04 15:13:41,519 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 15:13:41,756 : INFO : Test_login_params : test_login_params : 29 : Entering password--->123456
+ 2025-11-04 15:13:41,773 : INFO : Test_login : test_login : 31 : Entering Password--->123456
+ 2025-11-04 15:13:41,773 : INFO : Test_login : test_login : 31 : Entering Password--->123456
+ 2025-11-04 15:13:41,981 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 15:13:41,981 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 15:13:42,317 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 15:13:42,319 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 15:13:42,331 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 38 : clicking on submit Button
+ 2025-11-04 15:13:42,343 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 15:13:42,530 : INFO : Test_login : test_login : 33 : click on submit button
+ 2025-11-04 15:13:42,530 : INFO : Test_login : test_login : 33 : click on submit button
+ 2025-11-04 15:13:42,536 : INFO : Test_login_params : test_login_params : 32 : click on submit button
+ 2025-11-04 15:13:42,701 : INFO : Test_order_amount : test_order_amount : 37 : validating login Status
+ 2025-11-04 15:13:42,785 : INFO : Test_order_amount : test_order_amount : 39 : capture Pass screen shot
+ 2025-11-04 15:13:42,843 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:13:42,843 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:13:42,999 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 15:13:43,417 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 15:13:43,580 : INFO : Test_order_amount : test_order_amount : 50 : Validating order amount
+ 2025-11-04 15:13:43,580 : INFO : Test_order_amount : test_order_amount : 52 : clicking on Applemackbook
+ 2025-11-04 15:13:43,649 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 15:13:43,907 : INFO : Test_login_params : test_login_params : 35 : validating login status
+ 2025-11-04 15:13:43,909 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 41 : Validating order Amount
+ 2025-11-04 15:13:43,909 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 43 : clicking on applemackbook
+ 2025-11-04 15:13:43,909 : INFO : Test_login : test_login : 36 : validate login status
+ 2025-11-04 15:13:43,909 : INFO : Test_login : test_login : 36 : validate login status
+ 2025-11-04 15:13:44,146 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:13:44,146 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:13:44,157 : INFO : Test_login_params : test_login_params : 38 : caputred screen shots
+ 2025-11-04 15:13:44,158 : INFO : Test_login_params : test_login_params : 39 : Test case 004 is Passed
+ 2025-11-04 15:13:44,166 : INFO : Test_login : test_login : 38 : Test case 001 is Passed
+ 2025-11-04 15:13:44,166 : INFO : Test_login : test_login : 38 : Test case 001 is Passed
+ 2025-11-04 15:13:44,166 : INFO : Test_login : test_login : 39 : Capturing screen shot
+ 2025-11-04 15:13:44,166 : INFO : Test_login : test_login : 39 : Capturing screen shot
+ 2025-11-04 15:13:44,226 : INFO : Test_login : test_login : 50 : validating Expected result Pass
+ 2025-11-04 15:13:44,226 : INFO : Test_login : test_login : 50 : validating Expected result Pass
+ 2025-11-04 15:13:44,226 : INFO : Test_login : test_login : 52 : Writing data from file
+ 2025-11-04 15:13:44,226 : INFO : Test_login : test_login : 52 : Writing data from file
+ 2025-11-04 15:13:44,371 : INFO : Test_login : test_login : 54 : clicking on logout button
+ 2025-11-04 15:13:44,371 : INFO : Test_login : test_login : 54 : clicking on logout button
+ 2025-11-04 15:13:44,526 : INFO : Test_order_amount : test_order_amount : 54 : clicking on add to cart
+ 2025-11-04 15:13:44,737 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 45 : click on add to cart
+ 2025-11-04 15:13:44,875 : INFO : Test_login : test_login : 56 : clicking on logout button
+ 2025-11-04 15:13:44,875 : INFO : Test_login : test_login : 56 : clicking on logout button
+ 2025-11-04 15:13:45,296 : INFO : Test_order_amount : test_order_amount : 56 : select product quantity
+ 2025-11-04 15:13:45,466 : INFO : Test_login_params : test_login_params : 58 : Test case 004 is passed
+ 2025-11-04 15:13:45,512 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 47 : select 1st product quantity 
+ 2025-11-04 15:13:45,566 : INFO : Test_login_params : test_login_params : 58 : Test case 004 is passed
+ 2025-11-04 15:13:45,731 : INFO : Test_order_amount : test_order_amount : 58 : clicking on continue shopping
+ 2025-11-04 15:13:45,743 : INFO : Test_login_params : test_login_params : 58 : Test case 004 is passed
+ 2025-11-04 15:13:45,802 : INFO : Test_login : test_login : 58 : capture screen shot
+ 2025-11-04 15:13:45,802 : INFO : Test_login : test_login : 58 : capture screen shot
+ 2025-11-04 15:13:46,181 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 49 : click on continue shopping
+ 2025-11-04 15:13:46,902 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:13:46,902 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:13:47,394 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:13:47,394 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:13:47,592 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 15:13:47,592 : INFO : Test_login : test_login : 42 : Entering Password-->123456
+ 2025-11-04 15:13:47,741 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:13:47,741 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:13:48,212 : INFO : Test_order_amount : test_order_amount : 61 : clicking on appleidea pad retina
+ 2025-11-04 15:13:48,274 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:13:48,274 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:13:48,600 : INFO : Test_order_amount : test_order_amount : 63 : clicking on add to cart button
+ 2025-11-04 15:13:48,667 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 52 : click on apple idea pad retina
+ 2025-11-04 15:13:49,032 : INFO : Test_order_amount : test_order_amount : 65 : selecting 2nd product quantity
+ 2025-11-04 15:13:49,077 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 54 : click on add to cart
+ 2025-11-04 15:13:49,405 : INFO : Test_order_amount : test_order_amount : 67 : clicking on continue shoping
+ 2025-11-04 15:13:49,697 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 56 : select 2nd product quantity 
+ 2025-11-04 15:13:49,923 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 58 : clicking on continue shoping
+ 2025-11-04 15:13:50,310 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 15:13:50,310 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 15:13:50,350 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 15:13:50,350 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 15:13:50,350 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 15:13:50,350 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 15:13:50,350 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 15:13:50,350 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 15:13:50,443 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 15:13:50,443 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 15:13:51,113 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:13:51,113 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:13:51,651 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:13:51,651 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:13:51,934 : INFO : Test_order_amount : test_order_amount : 70 : clicking on headphone
+ 2025-11-04 15:13:51,950 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 15:13:51,950 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 15:13:52,209 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:13:52,209 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:13:52,466 : INFO : Test_order_amount : test_order_amount : 72 : clicking on add to cart
+ 2025-11-04 15:13:52,562 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 61 : click on headphone
+ 2025-11-04 15:13:52,834 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:13:52,834 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:13:53,317 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 63 : click on add to cart
+ 2025-11-04 15:13:53,459 : INFO : Test_order_amount : test_order_amount : 74 : selecting 3rd product quantity
+ 2025-11-04 15:13:53,763 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 65 : select 3rd product quantity
+ 2025-11-04 15:13:54,442 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 68 : verify order palce
+ 2025-11-04 15:13:54,442 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 70 : clicking on proced to checkout
+ 2025-11-04 15:13:55,559 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 15:13:55,559 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 15:13:55,602 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 15:13:55,602 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 15:13:55,602 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 15:13:55,602 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 15:13:55,602 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 15:13:55,602 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 15:13:55,690 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 15:13:55,690 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 15:13:55,858 : INFO : Test_order_amount : test_order_amount : 77 : validating order amount
+ 2025-11-04 15:13:56,167 : INFO : Test_order_amount : test_order_amount : 79 : Test case 002  Pass
+ 2025-11-04 15:13:56,167 : INFO : Test_order_amount : test_order_amount : 80 : capture screen shot
+ 2025-11-04 15:13:56,345 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:13:56,345 : INFO : Test_login : test_login : 37 : click on login button
+ 2025-11-04 15:13:56,860 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:13:56,860 : INFO : Test_login : test_login : 40 : Entering Email Address-->test@test21.com
+ 2025-11-04 15:13:57,379 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 73 : Entering First Name-->pruthviraj
+ 2025-11-04 15:13:57,610 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 15:13:57,610 : INFO : Test_login : test_login : 42 : Entering Password-->1234556
+ 2025-11-04 15:13:57,756 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 75 : Entering Last Name-->Deokate
+ 2025-11-04 15:13:57,838 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:13:57,838 : INFO : Test_login : test_login : 44 : clicking on submit button
+ 2025-11-04 15:13:57,986 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 77 : Entering Mobile No-->8830393631
+ 2025-11-04 15:13:58,232 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 79 : Entering Address-->Surbhi Nagar yavatmal
+ 2025-11-04 15:13:58,448 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:13:58,448 : INFO : Test_login : test_login : 47 : validating login status
+ 2025-11-04 15:13:58,556 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 81 : Entering zip code-->445001
+ 2025-11-04 15:13:58,690 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 83 : Entering city
+ 2025-11-04 15:13:58,850 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 85 : Entering owner Name-->Tushar
+ 2025-11-04 15:13:58,963 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 87 : Entering CVV No--->257
+ 2025-11-04 15:13:59,078 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 89 : Entering card Number
+ 2025-11-04 15:13:59,369 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 94 : Entering xpiry year
+ 2025-11-04 15:13:59,499 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 96 : Entering Month
+ 2025-11-04 15:13:59,655 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 98 : clicking on continue to checkout
+ 2025-11-04 15:14:00,443 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 101 : validating order place 
+ 2025-11-04 15:14:00,475 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 103 : Test case 003 Pass
+ 2025-11-04 15:14:00,475 : INFO : Test_proceed_To_check_out : test_proceed_to_check_out : 104 : captured screen shot
+ 2025-11-04 15:14:00,526 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 15:14:00,526 : INFO : Test_login : test_login : 73 : writing data from file
+ 2025-11-04 15:14:00,573 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 15:14:00,573 : INFO : Test_login : test_login : 75 : validating Expected result
+ 2025-11-04 15:14:00,573 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 15:14:00,573 : INFO : Test_login : test_login : 83 : validating Expected Result Pass
+ 2025-11-04 15:14:00,573 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 15:14:00,573 : INFO : Test_login : test_login : 85 : writing data from file
+ 2025-11-04 15:14:00,678 : INFO : Test_login : test_login : 87 : Capture Screen Shot
+ 2025-11-04 15:14:00,678 : INFO : Test_login : test_login : 87 : Capture Screen Shot

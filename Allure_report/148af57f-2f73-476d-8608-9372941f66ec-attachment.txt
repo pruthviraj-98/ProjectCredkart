@@ -1,0 +1,43 @@
+[32mINFO    [0m Test_login:test_login_DDT.py:25 Going to url
+[32mINFO    [0m Test_login:test_login_DDT.py:27 Counting the Number of Rows
+[32mINFO    [0m Test_login:test_login_DDT.py:31 Reading Email adress password and Expected result from file
+[32mINFO    [0m Test_login:test_login_DDT.py:37 click on login button
+[32mINFO    [0m Test_login:test_login_DDT.py:40 Entering Email Address-->test@test21.com
+[32mINFO    [0m Test_login:test_login_DDT.py:42 Entering Password-->123456
+[32mINFO    [0m Test_login:test_login_DDT.py:44 clicking on submit button
+[32mINFO    [0m Test_login:test_login_DDT.py:47 validating login status
+[32mINFO    [0m Test_login:test_login_DDT.py:50 validating Expected result Pass
+[32mINFO    [0m Test_login:test_login_DDT.py:52 Writing data from file
+[32mINFO    [0m Test_login:test_login_DDT.py:54 clicking on logout button
+[32mINFO    [0m Test_login:test_login_DDT.py:56 clicking on logout button
+[32mINFO    [0m Test_login:test_login_DDT.py:58 capture screen shot
+[32mINFO    [0m Test_login:test_login_DDT.py:37 click on login button
+[32mINFO    [0m Test_login:test_login_DDT.py:40 Entering Email Address-->test@test21.com
+[32mINFO    [0m Test_login:test_login_DDT.py:42 Entering Password-->123456
+[32mINFO    [0m Test_login:test_login_DDT.py:44 clicking on submit button
+[32mINFO    [0m Test_login:test_login_DDT.py:47 validating login status
+[32mINFO    [0m Test_login:test_login_DDT.py:73 writing data from file
+[32mINFO    [0m Test_login:test_login_DDT.py:75 validating Expected result
+[32mINFO    [0m Test_login:test_login_DDT.py:83 validating Expected Result Pass
+[32mINFO    [0m Test_login:test_login_DDT.py:85 writing data from file
+[32mINFO    [0m Test_login:test_login_DDT.py:87 Capture Screen Shot
+[32mINFO    [0m Test_login:test_login_DDT.py:37 click on login button
+[32mINFO    [0m Test_login:test_login_DDT.py:40 Entering Email Address-->test@test21.com
+[32mINFO    [0m Test_login:test_login_DDT.py:42 Entering Password-->1234556
+[32mINFO    [0m Test_login:test_login_DDT.py:44 clicking on submit button
+[32mINFO    [0m Test_login:test_login_DDT.py:47 validating login status
+[32mINFO    [0m Test_login:test_login_DDT.py:73 writing data from file
+[32mINFO    [0m Test_login:test_login_DDT.py:75 validating Expected result
+[32mINFO    [0m Test_login:test_login_DDT.py:83 validating Expected Result Pass
+[32mINFO    [0m Test_login:test_login_DDT.py:85 writing data from file
+[32mINFO    [0m Test_login:test_login_DDT.py:87 Capture Screen Shot
+[32mINFO    [0m Test_login:test_login_DDT.py:37 click on login button
+[32mINFO    [0m Test_login:test_login_DDT.py:40 Entering Email Address-->test@test21.com
+[32mINFO    [0m Test_login:test_login_DDT.py:42 Entering Password-->1234556
+[32mINFO    [0m Test_login:test_login_DDT.py:44 clicking on submit button
+[32mINFO    [0m Test_login:test_login_DDT.py:47 validating login status
+[32mINFO    [0m Test_login:test_login_DDT.py:73 writing data from file
+[32mINFO    [0m Test_login:test_login_DDT.py:75 validating Expected result
+[32mINFO    [0m Test_login:test_login_DDT.py:83 validating Expected Result Pass
+[32mINFO    [0m Test_login:test_login_DDT.py:85 writing data from file
+[32mINFO    [0m Test_login:test_login_DDT.py:87 Capture Screen Shot

@@ -1,0 +1,1 @@
+pytest -v -s --html=HTMLReports/ChromeReports.html --browser Chrome C:\automation_last_project\Test_cases\test_proceed_To_check_out.py

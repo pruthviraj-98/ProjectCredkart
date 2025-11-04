@@ -1,0 +1,22 @@
+[32mINFO    [0m Test_order_amount:test_order_amount.py:26 Going to url
+[32mINFO    [0m Test_order_amount:test_order_amount.py:28 click on login Button
+[32mINFO    [0m Test_order_amount:test_order_amount.py:30 click on login Button
+[32mINFO    [0m Test_order_amount:test_order_amount.py:32 Entering password--->123456
+[32mINFO    [0m Test_order_amount:test_order_amount.py:34 click on submit button
+[32mINFO    [0m Test_order_amount:test_order_amount.py:37 validating login Status
+[32mINFO    [0m Test_order_amount:test_order_amount.py:39 capture Pass screen shot
+[32mINFO    [0m Test_order_amount:test_order_amount.py:50 Validating order amount
+[32mINFO    [0m Test_order_amount:test_order_amount.py:52 clicking on Applemackbook
+[32mINFO    [0m Test_order_amount:test_order_amount.py:54 clicking on add to cart
+[32mINFO    [0m Test_order_amount:test_order_amount.py:56 select product quantity
+[32mINFO    [0m Test_order_amount:test_order_amount.py:58 clicking on continue shopping
+[32mINFO    [0m Test_order_amount:test_order_amount.py:61 clicking on appleidea pad retina
+[32mINFO    [0m Test_order_amount:test_order_amount.py:63 clicking on add to cart button
+[32mINFO    [0m Test_order_amount:test_order_amount.py:65 selecting 2nd product quantity
+[32mINFO    [0m Test_order_amount:test_order_amount.py:67 clicking on continue shoping
+[32mINFO    [0m Test_order_amount:test_order_amount.py:70 clicking on headphone
+[32mINFO    [0m Test_order_amount:test_order_amount.py:72 clicking on add to cart
+[32mINFO    [0m Test_order_amount:test_order_amount.py:74 selecting 3rd product quantity
+[32mINFO    [0m Test_order_amount:test_order_amount.py:77 validating order amount
+[32mINFO    [0m Test_order_amount:test_order_amount.py:79 Test case 002  Pass
+[32mINFO    [0m Test_order_amount:test_order_amount.py:80 capture screen shot
